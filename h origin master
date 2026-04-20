@@ -1,0 +1,30 @@
+[33mcommit 12f8798ba7a7573a446a22add877d106f76c4b9c[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;32mfeature-mainjsx[m[33m)[m
+Author: Paulo Santos <paulosantos@iresm.edu.ar>
+Date:   Mon Apr 20 13:08:45 2026 -0300
+
+    Prueba modificando main.jsx
+
+[33mcommit 6e6b3acebef8c680d074206f536d4fc17d0ec65d[m
+Merge: 889d3b1 a49e787
+Author: Paulo Santos <paulosantos@iresm.edu.ar>
+Date:   Mon Apr 20 11:14:43 2026 -0300
+
+    Merge master
+
+[33mcommit 889d3b17264c120c2498c722656cbf65e495637e[m
+Author: Paulo Santos <paulosantos@iresm.edu.ar>
+Date:   Mon Apr 20 11:10:08 2026 -0300
+
+    Ecommerce base
+
+[33mcommit a49e787c2acc699b04cfa83cdd49058d43c8ec2b[m[33m ([m[1;31morigin/master[m[33m)[m
+Author: Paulo Santos <paulosantos@iresm.edu.ar>
+Date:   Mon Apr 20 08:47:23 2026 -0300
+
+    Doc agregada
+
+[33mcommit 669c91b9de34114af7f79b57dfffe7e021e0cb1e[m
+Author: Paulo Santos <paulosantos@iresm.edu.ar>
+Date:   Mon Apr 20 08:37:18 2026 -0300
+
+    Initial commit
